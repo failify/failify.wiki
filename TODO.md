@@ -10,4 +10,4 @@
 ## Workload
 * Custom Java Workload
 * Workload Generator
-* Nemesis start/stop emit during running a custom workload
+* Nemesis start/stop emit in the middle of a custom workload
