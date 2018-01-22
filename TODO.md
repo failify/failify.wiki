@@ -6,3 +6,8 @@
 * Clock Drift
 * Network Partition
 * Network Delay
+
+## Workload
+* Custom Java Workload
+* Workload Generator
+* Nemesis start/stop emit during running a custom workload
