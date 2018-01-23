@@ -1,6 +1,7 @@
 ## General
 * Multi-pass Instrumentation
 * Node up/down/reset
+* Cluster startup check
 
 ## Execution Engine
 * Docker based single node execution engine
