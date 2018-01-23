@@ -7,7 +7,7 @@
 * Docker based single node execution engine
 * Docker based multi node execution engine
 
-## Nemesis
+## Nemesis (both dependency based and periodic)
 * Clock Drift
 * Network Partition
 * Network Delay
