@@ -15,3 +15,8 @@
 * Custom Java Workload
 * Workload Generator
 * Nemesis start/stop emit in the middle of a custom workload
+* Optional block until finish in the workloads
+
+## Assertion
+* Log-based assertion
+* Internal state assertion
