@@ -1,5 +1,4 @@
 ## General
-* Multi-pass Instrumentation
 * Node up/down/reset
 * Cluster startup check
 
